@@ -48,7 +48,8 @@ RUN --mount=type=cache,target=/root/.cache \
 FROM alpine:3.23
 
 # Install runtime dependencies
-RUN apk add --no-cache \
+RUN apk upgrade --no-cache \
+    && apk add --no-cache \
       ca-certificates \
       ghostscript \
       imagemagick \
