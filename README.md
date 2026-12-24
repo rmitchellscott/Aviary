@@ -128,6 +128,10 @@ See [API Reference](docs/API.md) for webhook details and integration examples.
 
 See [Deployment Guide](docs/DEPLOYMENT.md) for local build instructions and requirements.
 
+## Support
+
+For bug reports, feature requests, and questions, go to [support.scottlabs.io/p/aviary](https://support.scottlabs.io/p/aviary).
+
 ## License
 Copyright (C) 2025 Mitchell Scott
 
